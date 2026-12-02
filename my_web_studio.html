@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My Web Studio creates modern, mobile-friendly websites for small businesses, shops, restaurants and professionals.">
+  <title>My Web Studio | Websites That Grow Your Business</title>
+  <style>
+    :root{--navy:#101a33;--blue:#4169f5;--blue2:#2d4fd0;--ink:#18223b;--muted:#66718a;--pale:#f4f6fc;--line:#e6eaf2;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.3px}.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--blue);color:white;font-size:20px}
+    .navlinks{display:flex;align-items:center;gap:26px;color:#4e5870;font-size:14px}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;border:0;cursor:pointer;transition:.2s}.btn:hover{background:var(--blue2);transform:translateY(-1px)}.btn-outline{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn-outline:hover{background:var(--pale);color:var(--ink)}
+    .hero{background:radial-gradient(circle at 80% 20%,#29458c 0,transparent 33%),linear-gradient(120deg,#101a33,#172b59);color:#fff;padding:86px 0 90px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#b9c8ff;background:#ffffff12;border:1px solid #ffffff24;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:750;letter-spacing:1px;text-transform:uppercase}
+    h1{font-size:clamp(40px,6vw,66px);line-height:1.06;letter-spacing:-2px;margin:20px 0}.hero p{font-size:18px;color:#c8d2e8;max-width:570px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn-outline{background:#ffffff10;border-color:#ffffff35;color:#fff}
+    .mockup{background:#fff;color:var(--ink);border-radius:18px;padding:17px;box-shadow:0 25px 70px #050b1c66;transform:rotate(1deg)}.mock-top{display:flex;gap:5px;padding:3px 0 15px}.dot{width:8px;height:8px;border-radius:50%;background:#d6dbea}.mock-banner{background:linear-gradient(135deg,#e9efff,#f6f8ff);border-radius:12px;padding:22px;margin-bottom:12px}.mock-banner small{color:var(--blue);font-weight:800}.mock-banner h3{font-size:23px;line-height:1.2;margin:8px 0}.mock-banner p{font-size:12px;color:var(--muted);margin:0}.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mock-card{height:76px;border:1px solid var(--line);border-radius:9px;padding:10px;font-size:10px;color:#58647e}.mock-icon{font-size:18px;display:block;margin-bottom:5px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:9px 0 12px;letter-spacing:-1px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{border:1px solid var(--line);border-radius:16px;padding:25px;background:#fff;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 15px 35px #1c2d5510}.service-icon{width:46px;height:46px;border-radius:13px;background:#edf1ff;display:grid;place-items:center;font-size:22px}.service h3{margin:16px 0 6px;font-size:18px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .why{background:var(--pale)}.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.why h2{font-size:38px;line-height:1.15;letter-spacing:-1px;margin:10px 0 15px}.why p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.check{font-size:14px;font-weight:700}.check span{color:#1caa72;margin-right:8px}.why-panel{background:var(--navy);color:#fff;padding:30px;border-radius:18px}.why-panel h3{font-size:22px;margin:0 0 15px}.step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #ffffff20}.step:last-child{border:0}.num{width:30px;height:30px;flex:none;display:grid;place-items:center;background:#ffffff18;color:#bcccff;border-radius:9px;font-weight:800}.step b{display:block}.step small{color:#bdc8dd}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.process-card{padding:20px;border:1px solid var(--line);border-radius:14px}.process-card strong{color:var(--blue);font-size:13px}.process-card h3{font-size:17px;margin:8px 0}.process-card p{font-size:13px;color:var(--muted);margin:0}
+    .cta{background:linear-gradient(120deg,#3158df,#192e72);color:#fff;text-align:center;padding:64px 20px;border-radius:22px}.cta h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 12px}.cta p{color:#d6e0ff;margin:0 auto 24px;max-width:580px}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px}.contact-info{background:var(--pale);padding:28px;border-radius:16px}.contact-info h3{margin-top:0}.contact-info p{color:var(--muted);font-size:14px}.form{display:grid;gap:13px}.form label{font-size:13px;font-weight:750}.form input,.form select,.form textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #dce2ee;border-radius:9px;font:inherit;background:#fff}.form textarea{min-height:115px;resize:vertical}.form-note{font-size:12px;color:var(--muted)}
+    footer{background:#0d1730;color:#c4cee2;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:13px}.footer-brand{color:#fff;font-weight:800}
+    @media(max-width:800px){.hero-grid,.why-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.mockup{max-width:520px}.services{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.navlinks a:not(.btn){display:none}}
+    @media(max-width:520px){section{padding:58px 0}.services,.process{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.hero p{font-size:16px}.nav .btn{padding:10px 12px;font-size:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="#home"><span class="brand-mark">✦</span><span>MY WEB STUDIO</span></a>
+      <div class="navlinks">
+        <a href="#services">Services</a><a href="#process">How it works</a><a href="#contact">Contact</a>
+        <a class="btn" href="#contact">Get a Quote</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">✦ Your digital growth partner</span>
+        <h1>We build websites that move your business forward.</h1>
+        <p>Modern, mobile-friendly websites for small businesses, shops, restaurants and professionals. Make a great first impression and help more customers find you online.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Start Your Project&nbsp; →</a>
+          <a class="btn btn-outline" href="#services">Explore Services</a>
+        </div>
+      </div>
+      <div class="mockup" aria-label="Website design preview">
+        <div class="mock-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+        <div class="mock-banner"><small>YOUR BUSINESS ONLINE</small><h3>A better website.<br>A stronger business.</h3><p>Beautiful design made for your customers.</p></div>
+        <div class="mock-cards">
+          <div class="mock-card"><span class="mock-icon">🛍️</span>Online Store</div>
+          <div class="mock-card"><span class="mock-icon">🍽️</span>Restaurant</div>
+          <div class="mock-card"><span class="mock-icon">🏢</span>Company</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><span class="kicker">What we do</span><h2>Website solutions for every business</h2><p>Whether you are starting out or growing an established business, we can help you build your online presence.</p></div>
+        <div class="services">
+          <article class="service"><div class="service-icon">🏢</div><h3>Business Websites</h3><p>Professional company profiles, service pages and contact details that build trust.</p></article>
+          <article class="service"><div class="service-icon">🛍️</div><h3>Online Stores</h3><p>Product showcases, categories and clear ways for customers to place orders.</p></article>
+          <article class="service"><div class="service-icon">🍽️</div><h3>Restaurant Websites</h3><p>Menus, food galleries, opening hours, location and reservation enquiries.</p></article>
+          <article class="service"><div class="service-icon">💇</div><h3>Service Businesses</h3><p>Websites for salons, clinics, repair services, consultants and local professionals.</p></article>
+          <article class="service"><div class="service-icon">📱</div><h3>Mobile-Friendly Design</h3><p>Responsive layouts that are easy to use on phones, tablets and computers.</p></article>
+          <article class="service"><div class="service-icon">🛠️</div><h3>Updates & Maintenance</h3><p>Content updates, small improvements and ongoing website care by arrangement.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="container why-grid">
+        <div><span class="kicker">Why choose us</span><h2>A website that works for your customers.</h2><p>We focus on clear information, simple navigation and a design that presents your business professionally.</p>
+          <div class="checks"><div class="check"><span>✓</span>Mobile-friendly layouts</div><div class="check"><span>✓</span>Clean modern design</div><div class="check"><span>✓</span>Clear contact options</div><div class="check"><span>✓</span>Personal project support</div></div>
+        </div>
+        <div class="why-panel"><h3>Your project, made simple</h3>
+          <div class="step"><span class="num">1</span><div><b>Tell us about your business</b><small>Share your goals, content and preferred style.</small></div></div>
+          <div class="step"><span class="num">2</span><div><b>Review the design</b><small>We prepare a layout for your feedback.</small></div></div>
+          <div class="step"><span class="num">3</span><div><b>Build and refine</b><small>We develop the pages and make agreed revisions.</small></div></div>
+          <div class="step"><span class="num">4</span><div><b>Launch your website</b><small>Your approved website goes live on the agreed hosting.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head"><span class="kicker">How it works</span><h2>From idea to online</h2><p>A clear process helps you know what happens at every stage.</p></div>
+        <div class="process">
+          <article class="process-card"><strong>STEP 01</strong><h3>Free enquiry</h3><p>Tell us what your business does and what you need.</p></article>
+          <article class="process-card"><strong>STEP 02</strong><h3>Project quote</h3><p>We agree on pages, features, timeline and price before work begins.</p></article>
+          <article class="process-card"><strong>STEP 03</strong><h3>Design & build</h3><p>We create the website and share progress for your feedback.</p></article>
+          <article class="process-card"><strong>STEP 04</strong><h3>Launch</h3><p>After approval and final payment, we publish and hand over the site.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta"><h2>Ready to take your business online?</h2><p>Tell us about your project. We will discuss the right website for your goals and budget.</p><a class="btn" style="background:#fff;color:#2347bd" href="#contact">Request a Free Quote&nbsp; →</a></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Let's talk</span><h2>Tell us about your project</h2><p>Fill in the details below to prepare an enquiry email.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info"><h3>My Web Studio</h3><p>Professional websites for businesses of all sizes.</p><p><b>Services:</b><br>Business websites · Online stores · Restaurant websites · Website maintenance</p><p><b>Working with:</b><br>Local and international clients (subject to agreed payment and delivery arrangements).</p></div>
+          <form class="form" id="enquiry">
+            <label>Your name<input name="name" required placeholder="Enter your name"></label>
+            <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+            <label>Business type<select name="business" required><option value="">Choose your business</option><option>Restaurant / Cafe</option><option>Shop / Online store</option><option>Hotel / Travel</option><option>Company / Professional service</option><option>Salon / Clinic</option><option>Other</option></select></label>
+            <label>Tell us what you need<textarea name="message" required placeholder="What kind of website do you need? How many pages or features?"></textarea></label>
+            <button class="btn" type="submit">Prepare Enquiry Email →</button>
+            <div class="form-note">Before publishing, replace the placeholder email address in the page code with your real business email. The form opens the visitor's email app; it does not store or send enquiries automatically.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-row"><span class="footer-brand">✦ MY WEB STUDIO</span><span>Professional websites. Personal service.</span><span>© <span id="year"></span> My Web Studio</span></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiry').addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(this);
+      const subject = encodeURIComponent('Website enquiry from ' + data.get('name'));
+      const body = encodeURIComponent(
+        'Name: ' + data.get('name') + '\nEmail: ' + data.get('email') +
+        '\nBusiness type: ' + data.get('business') + '\nProject details: ' + data.get('message')
+      );
+      window.location.href = 'mailto:YOUR_EMAIL@example.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
+</body>
+</html>
